@@ -11,3 +11,4 @@ Send us your sets and rigs using this software and we'll feature them here!
 ### Vlad Vix Music
 
 * Atmosphere episode 150 (https://youtu.be/NcMsXm_65EQ?list=PLu0r_ggKysUtdGBPM7OZ5MzcKipHBdSpf&t=1874)
+* Atmosphere episode 151 (https://youtu.be/WIWllnom3-8?t=1803)
