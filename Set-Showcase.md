@@ -4,10 +4,11 @@ Send us your sets and rigs using this software and we'll feature them here!
 
 ### /akasaka
 
-* Anison Hijack — October 10, 2021 — https://youtu.be/KRnWzfoT6tU
-* Anison Hijack presents Heatwave Hijack 2022 — July 16, 2022 — https://youtu.be/t8FJS4JKvpg
 * Anison Hijack Mini vol. 5 — May 9, 2021 (debut) — https://youtu.be/hcdWe641rPE
 * Anison Pre-Heatwave Hijack — July 7, 2021 — https://youtu.be/mO9r9WSWA8E
+* Anison Hijack — October 10, 2021 — https://youtu.be/KRnWzfoT6tU
+* Anison Hijack presents Heatwave Hijack 2022 — July 16, 2022 — https://youtu.be/t8FJS4JKvpg
+* Anysong Hijack — August 27, 2022 — https://youtu.be/KQ-SPadHCho
 
 ### Vlad Vix Music
 
